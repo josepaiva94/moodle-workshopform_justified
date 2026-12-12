@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.550
+In the library, choose a form or import a CSV or Excel file.
+
+00:00:04.600 --> 00:00:09.083 line:5%
+Check the rules before adding the criteria.
+
+00:00:09.133 --> 00:00:12.950 line:5%
+Open the form to edit the three criteria.
+
+00:00:13.000 --> 00:00:17.750
+For Evidence, require a minimum of five words.
+
+00:00:17.800 --> 00:00:22.350
+Open the rubric options for Clarity.
+
+00:00:22.400 --> 00:00:26.150
+Here, only scores below 6 require a justification.
+
+00:00:26.200 --> 00:00:29.617 line:5%
+Each level has a score and a description.
+
+00:00:29.667 --> 00:00:34.150
+Add questions to guide the feedback.
+
+00:00:34.200 --> 00:00:38.350
+The asterisk makes the first question compulsory.
+
+00:00:38.400 --> 00:00:41.750
+Ana gives Evidence 8 out of 10.
+
+00:00:41.800 --> 00:00:46.083
+Moodle counts the words as Ana types.
+
+00:00:46.133 --> 00:00:50.417
+Choosing level 5 makes a justification mandatory.
+
+00:00:50.467 --> 00:00:54.817
+On the last criterion she suggests an improvement without a score.
+
+00:00:54.867 --> 00:00:59.417 line:5%
+When Ana saves, Moodle flags the missing justification.
+
+00:00:59.467 --> 00:01:03.817
+Ana explains her score. Her other answers are preserved.
+
+00:01:03.867 --> 00:01:09.417 line:5%
+She can now save the assessment.

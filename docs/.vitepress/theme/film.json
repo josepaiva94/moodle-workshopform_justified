@@ -1,0 +1,101 @@
+{
+  "duration": 67.4,
+  "chapters": [
+    {
+      "t": 0,
+      "pt": "Na biblioteca, escolha uma grelha ou importe um ficheiro CSV ou Excel.",
+      "en": "In the library, choose a form or import a CSV or Excel file.",
+      "chapter": [
+        "Importar a grelha",
+        "Import the form"
+      ]
+    },
+    {
+      "t": 4.34,
+      "pt": "Verifique as regras antes de acrescentar os critérios.",
+      "en": "Check the rules before adding the criteria."
+    },
+    {
+      "t": 8.84,
+      "pt": "Abra a grelha para editar os três critérios.",
+      "en": "Open the form to edit the three criteria."
+    },
+    {
+      "t": 12.74,
+      "pt": "Em Fundamentação, exija pelo menos cinco palavras.",
+      "en": "For Evidence, require a minimum of five words.",
+      "chapter": [
+        "Exigir uma justificação",
+        "Require an explanation"
+      ]
+    },
+    {
+      "t": 17.54,
+      "pt": "Em Clareza, abra as opções da rubrica.",
+      "en": "Open the rubric options for Clarity."
+    },
+    {
+      "t": 21.62,
+      "pt": "Aqui, só as notas inferiores a 6 exigem justificação.",
+      "en": "Here, only scores below 6 require a justification."
+    },
+    {
+      "t": 25.42,
+      "pt": "Cada nível tem uma pontuação e uma descrição.",
+      "en": "Each level has a score and a description."
+    },
+    {
+      "t": 28.86,
+      "pt": "Acrescente perguntas para orientar os comentários.",
+      "en": "Add questions to guide the feedback."
+    },
+    {
+      "t": 33.37,
+      "pt": "O asterisco indica que a primeira pergunta é obrigatória.",
+      "en": "The asterisk makes the first question compulsory."
+    },
+    {
+      "t": 37.6,
+      "pt": "A Ana dá 8 em 10 à fundamentação.",
+      "en": "Ana gives Evidence 8 out of 10.",
+      "chapter": [
+        "Rever como estudante",
+        "Review as a student"
+      ]
+    },
+    {
+      "t": 40.85,
+      "pt": "O Moodle conta as palavras à medida que a Ana escreve.",
+      "en": "Moodle counts the words as Ana types."
+    },
+    {
+      "t": 45.15,
+      "pt": "Ao escolher o nível 5, a Ana tem de justificar a nota.",
+      "en": "Choosing level 5 makes a justification mandatory."
+    },
+    {
+      "t": 49.5,
+      "pt": "No último critério, sugere uma melhoria sem atribuir nota.",
+      "en": "On the last criterion she suggests an improvement without a score."
+    },
+    {
+      "t": 53.9,
+      "pt": "Ao guardar, o Moodle assinala a justificação em falta.",
+      "en": "When Ana saves, Moodle flags the missing justification.",
+      "chapter": [
+        "Corrigir e guardar",
+        "Correct and save"
+      ]
+    },
+    {
+      "t": 58.5,
+      "pt": "A Ana explica a nota. As outras respostas mantêm-se.",
+      "en": "Ana explains her score. Her other answers are preserved."
+    },
+    {
+      "t": 62.9,
+      "pt": "Agora já pode guardar a revisão.",
+      "en": "She can now save the assessment."
+    }
+  ]
+}

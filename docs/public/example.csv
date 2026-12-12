@@ -1,0 +1,4 @@
+description,grade,weight,required,condition,threshold,minwords,guidance,questions,levels
+Evidence,10,2,1,never,0,5,Which sources support the proposal?,,
+Clarity,10,1,0,below,6,5,Which passage would you clarify and how?,,
+Suggestions,0,0,0,never,0,0,,* What improvement would you suggest?,

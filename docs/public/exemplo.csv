@@ -1,0 +1,4 @@
+description,grade,weight,required,condition,threshold,minwords,guidance,questions,levels
+Fundamentação,10,2,1,never,0,5,Que fontes sustentam a proposta?,,
+Clareza,10,1,0,below,6,5,Que passagem tornaria mais clara e como?,,
+Sugestões,0,0,0,never,0,0,,* Que melhoria sugere?,

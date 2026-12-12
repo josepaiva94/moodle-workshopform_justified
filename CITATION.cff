@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this plugin when using it in published work."
+title: "Accumulative grading with justifications for Moodle Workshop"
+type: software
+authors:
+  - family-names: Paiva
+    given-names: José Carlos
+    website: "https://github.com/josepaiva94"
+version: "2.0.1"
+repository-code: "https://github.com/josepaiva94/moodle-workshopform_justified"
+url: "https://josepaiva94.github.io/moodle-workshopform_justified/"
+license: GPL-3.0-or-later
+license-url: "https://github.com/josepaiva94/moodle-workshopform_justified/blob/main/NOTICE.md"

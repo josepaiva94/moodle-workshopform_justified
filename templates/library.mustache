@@ -1,0 +1,41 @@
+{{! SPDX-FileCopyrightText: 2026 José Carlos Paiva
+    SPDX-License-Identifier: MIT OR GPL-3.0-or-later }}
+<div class="wj-library">
+    <div class="wj-intro">
+        <a href="{{sample}}">{{#str}}sample, workshopform_justified{{/str}}</a>
+        <a href="{{download}}">{{#str}}download, workshopform_justified{{/str}}</a>
+    </div>
+    {{^available}}<p>{{#str}}closed, workshopform_justified{{/str}}</p>{{/available}}
+    {{#available}}
+    <form method="post" action="{{action}}" enctype="multipart/form-data">
+        <input type="hidden" name="sesskey" value="{{sesskey}}">
+        {{#preview}}
+        <input type="hidden" name="token" value="{{token}}">
+        {{#records}}
+        <section>
+            <h4>{{description}}</h4>
+            <p>{{grading}}{{#grade}} · {{#str}}weight, workshopform_justified{{/str}} {{weight}}{{/grade}}</p>
+            <p class="wj-meta">{{rule}}</p>
+            <div class="wj-lines">{{rules.guidance}}
+{{rules.questions}}
+{{rules.levels}}</div>
+        </section>
+        {{/records}}
+        <button class="btn btn-primary">{{#str}}confirm, workshopform_justified{{/str}}</button>
+        <a class="btn btn-secondary" href="{{action}}">{{#str}}cancel{{/str}}</a>
+        {{/preview}}
+        {{^preview}}
+        <p>{{#str}}libraryhelp, workshopform_justified{{/str}}</p>
+        <label for="wj-source">{{#str}}source, workshopform_justified{{/str}}</label>
+        <select id="wj-source" class="form-select mb-4" name="source">
+            <option value="0">{{#str}}choosedots{{/str}}</option>
+            {{#sources}}<option value="{{id}}">{{label}}</option>{{/sources}}
+        </select>
+        <label for="wj-grid">{{#str}}file, workshopform_justified{{/str}}</label>
+        <input type="file" id="wj-grid" name="grid" accept=".csv,.xlsx" class="form-control mb-2">
+        <p>{{#str}}filehelp, workshopform_justified{{/str}}</p>
+        <button class="btn btn-primary">{{#str}}preview, workshopform_justified{{/str}}</button>
+        {{/preview}}
+    </form>
+    {{/available}}
+</div>

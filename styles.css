@@ -1,0 +1,63 @@
+/* SPDX-FileCopyrightText: 2026 José Carlos Paiva
+ * SPDX-License-Identifier: MIT OR GPL-3.0-or-later
+ */
+.wj-editor, .assessmentform.justified, .wj-library {
+    --wj-ink: #172f46;
+    --wj-accent: #075c63;
+    --wj-line: #d7e1e9;
+    color: var(--wj-ink);
+    font-variant-numeric: tabular-nums;
+}
+.wj-intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 1rem 0;
+    background: #f0f7f7;
+    padding: 1rem 1.25rem;
+    border-radius: .8rem;
+}
+.wj-intro span { flex: 1 1 20rem; }
+.wj-intro a { font-weight: 600; color: var(--wj-accent); border-color: var(--wj-accent); }
+.wj-intro a.btn:hover { background: var(--wj-accent); color: white; }
+.wj-library section, .wj-library form,
+.mform.wj-editor fieldset[id^=id_dimension], .mform.assessmentform.justified fieldset[id^=id_dimension] {
+    padding: 1.1rem 1.35rem .85rem;
+    margin: 1rem 0;
+    border: 1px solid #d7e1e9;
+    border-radius: .85rem;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.wj-editor .ftoggler, .wj-editor .fheader,
+.assessmentform.justified .fheader, .assessmentform.justified .ftoggler {
+    font-size: 1.15rem;
+    font-weight: 650;
+    color: var(--wj-ink);
+}
+.wj-criterion { color: var(--wj-ink); font-size: 1.1rem; font-weight: 600; margin-bottom: 1rem; }
+.wj-criterion p { margin: 0; }
+.wj-meta { padding: .65rem 1rem; background: #e6f4f1; color: #075c63; font-size: .93rem; margin: .5rem 0 1rem; border-radius: .5rem; }
+.wj-meta.wj-optional { background: #f2f5f8; color: #435b6d; }
+.wj-meta.wj-ifbelow, .wj-meta.wj-ifabove { background: #fff3da; color: #7d4a08; }
+.wj-lines { white-space: pre-line; }
+.wj-library label { font-weight: 600; }
+.wj-library select { max-width: 100%; }
+.wj-editor .form-control, .assessmentform.justified .form-control { max-width: 100%; border-radius: .5rem; }
+.wj-editor .felement, .assessmentform.justified .felement { min-width: 0; }
+.assessmentform.justified textarea, .wj-editor textarea { width: 100%; resize: vertical; }
+.wj-editor input[type=checkbox], .assessmentform.justified input[type=checkbox] { accent-color: var(--wj-accent); }
+.wj-editor :focus-visible, .assessmentform.justified :focus-visible, .wj-library :focus-visible { outline: 3px solid #1978bd; outline-offset: 3px; }
+@media (max-width: 600px) {
+    .mform.wj-editor fieldset[id^=id_dimension], .mform.assessmentform.justified fieldset[id^=id_dimension] {
+        padding: .8rem;
+    }
+    .wj-intro { padding: .85rem; }
+    .wj-editor .felement select, .assessmentform.justified .felement select { max-width: 100%; }
+}
+
+.wj-meta strong:not(:empty) { display: block; margin-top: .35rem; }
+.wj-count { display: inline-block; font-weight: 600; margin-inline-start: .9rem; font-variant-numeric: tabular-nums; }
+.wj-count.wj-met { color: #075c47; }
